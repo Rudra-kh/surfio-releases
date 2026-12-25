@@ -2,6 +2,12 @@
 
 **Your internet life, wrapped.**
 
+
+
+https://github.com/user-attachments/assets/75ef335a-b74b-4844-8f1c-4aa7676c0bcf
+
+
+
 A 100% local Chrome extension (Manifest V3) that turns your browsing history — or a Google Takeout `History.json` — into recaps, heatmaps, Surf DNA, local roasts, a 12-slide Rewind, and shareable Surf Cards. No accounts, no servers, no tracking.
 
 ![Surfio Overview dashboard](docs/screenshots/surfboard.png)
